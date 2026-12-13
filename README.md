@@ -5,7 +5,7 @@
 Built for the CoinGecko API × Superteam "Long Tail" hackathon, **Trading** track.
 
 - Live app: https://worthwhere-app.github.io/worthwhere/
-- Demo video: _link to be added_ (copy in this repo: [docs/video/worthwhere-demo.mp4](docs/video/worthwhere-demo.mp4))
+- Demo video: https://youtu.be/6zDZBp6ydMI (copy in this repo: [docs/video/worthwhere-demo.mp4](docs/video/worthwhere-demo.mp4))
 - License: all rights reserved, see [LICENSE](LICENSE)
 
 ![Compare: one stock, every official version, every Solana venue](docs/screenshots/compare.png)
