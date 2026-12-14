@@ -5,7 +5,7 @@ on:
     branches: [main]
   schedule:
     # Hourly data refresh: CoinGecko market data (key from the repository secret) and Jupiter hourly quotes.
-    - cron: "7 * * * *"
+    - cron: "17 * * * *"
 permissions:
   contents: read
 concurrency:
